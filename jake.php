@@ -10,7 +10,7 @@ foreach ($data as $person) {
              $person->first_name . " " .
              $person->last_name .
              " (Spouse: " . $person->spouse->name . ")";
-        echo "<\n>";
+        echo "<>";
     }
 }
 ?>
